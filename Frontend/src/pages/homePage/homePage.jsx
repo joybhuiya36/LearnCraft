@@ -85,7 +85,7 @@ const HomePage = () => {
       <section>
         <div className="text-center mt-10">
           <h2 className="text-4xl text-gray-900 font-bold">
-            Join Our Community, Stay Updated!
+            Join Our Community
           </h2>
           <p className="text-gray-600 my-4">
             Enter your email address to register to our newsletter subscription
